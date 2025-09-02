@@ -1,0 +1,134 @@
+*{
+    box-sizing: border-box;
+}
+.w-fit{
+    width: fit-content;
+}
+.bg-white{
+    background-color: white;
+}
+.main{
+    background-color: #F7ECDE;
+    
+}
+
+.form-control:focus{
+    border-color: #FEC260;
+    box-shadow: 0 0 .25rem #FEC260;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+.submit{
+    background-color: #BB4120;
+    font-family: sans;
+    font-weight: 400;
+    font-size: 1rem;
+    color: white;
+}
+h2{
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    color: transparent;
+    background-clip: text;
+    font-family: right;
+    font-weight: 500;
+    font-size: 1.5625rem;
+}
+.visit{
+    background-color: #97a156;
+    color: white;
+}
+.visit:hover{
+    background-color: #8A9E23;
+    color: white;
+}
+.delete{
+    background-color: #eb1d36;
+    color: white;
+}
+.delete:hover{
+    background-color: #D30820;
+    color: white;
+}
+@font-face {
+    font-family:right ;
+    src: url(../fonts/Righteous/Righteous-Regular.ttf);
+}
+@font-face {
+    font-family:sans ;
+    src: url(../fonts/PT_Sans_Caption/PTSansCaption-Regular.ttf);
+}
+@font-face {
+    font-family: pacifito;
+    src: url(../fonts/Pacifico/Pacifico-Regular.ttf);
+}
+@font-face {
+    font-family:bree ;
+    src: url(../fonts/Bree_Serif/BreeSerif-Regular.ttf);
+}
+.name{
+    font-family: sans;
+    font-size: 1rem;
+   font-weight: 600;
+   color: rgb(33, 37, 41);
+}
+.form-control{
+    font-family: sans;
+    font-weight: 400;
+    font-size: 1rem;
+   color: rgb(33, 37, 41);
+
+}
+h1{
+    font-family: pacifito;
+    font-weight: 500;
+    font-size: 3.125rem;
+    color: rgb(53, 46, 40);
+
+}
+table{
+    border-color: transparent;
+    
+}
+
+.modal-dialog{
+  top: 30%;
+  filter: drop-shadow(0,0,.125rem,gray);
+
+}
+.modal-dialog p{
+    font-family: bree;
+    font-weight: 400;
+    font-size: 1.3125rem;
+    color: rgb(53, 46, 40);
+}
+
+.modal-dialog span{
+    padding-left: .625rem;
+font-family: sans;
+font-weight: 400;
+font-size: 1.125rem;
+color: rgb(33, 37, 41);
+}
+.firstI{
+    padding-bottom: .9375rem;
+}
+.modal-header{
+    border: 0;
+}
+.btn-close{
+opacity: 1;
+
+}
+.btn-close:focus{
+box-shadow: 0 0 0 0.25rem white;
+
+}
+
+th,td{
+    padding: .625rem;
+}
+
+
